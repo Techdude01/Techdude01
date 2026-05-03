@@ -1,23 +1,28 @@
-# Hey, I'm Kushal. 👋
 
-I build systems that sit at the intersection of computer vision, ML engineering, and full-stack development — from real-time inference on edge hardware to AI-powered web apps.
+
+# Hey, I'm Kushal.
+
+I build systems that live at the intersection of computer vision, ML engineering, and full-stack development — everything from real-time inference on edge hardware to AI-powered web apps.
 
 ---
 
-### 🛠️ What I Build
+### What I Build
 
 **Computer Vision & Robotics**
-Low-latency perception systems for robotics using YOLO and C++ on Jetson Orin/Nano hardware. Current focus: camera calibration, undistortion pipelines, and squeezing real-time performance out of constrained edge devices.
+
+Low-latency perception systems for robotics using YOLO and C++ on Jetson Orin/Nano hardware. Right now I'm deep in camera calibration, undistortion pipelines, and squeezing real-time performance out of constrained edge devices — the kind of work where milliseconds actually matter.
 
 **ML Engineering & Predictive Modeling**
-End-to-end ML pipelines — from raw data to deployed models. Projects span sports analytics (`NBAnomaly`, `NBAPredict`), financial signal processing (`MarketMind`), and medical AI (`AutoCPT`).
+
+End-to-end ML pipelines, from raw data to deployed models. My projects span sports analytics (`NBAnomaly`, `NBAPredict`), financial signal processing (`MarketMind`), and medical AI (`AutoCPT`).
 
 **Full-Stack & Systems**
-Production web apps with Next.js 15 and TypeScript, REST/WebSocket backends in Flask and Python, and distributed system design — minus the sharding.
+
+Production web apps with Next.js 15 and TypeScript, REST/WebSocket backends in Flask and Python, and distributed system design — minus the sharding (for now).
 
 ---
 
-### 🚀 Featured Projects
+### Featured Projects
 
 | Project | What it does | Stack |
 |---|---|---|
@@ -29,7 +34,7 @@ Production web apps with Next.js 15 and TypeScript, REST/WebSocket backends in F
 
 ---
 
-### 💻 Stack
+### Stack
 
 ![C++](https://img.shields.io/badge/C++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
@@ -40,16 +45,13 @@ Production web apps with Next.js 15 and TypeScript, REST/WebSocket backends in F
 
 ---
 
-### 📊 Stats
+### Stats
 
 <div align="left">
   <img src="https://github-readme-stats.vercel.app/api?username=Techdude01&show_icons=true&theme=transparent&hide_border=true&title_color=58A6FF&text_color=C9D1D9&icon_color=58A6FF" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Techdude01&layout=compact&theme=transparent&hide_border=true&title_color=58A6FF&text_color=C9D1D9" alt="Top Languages" />
-</div>
-
 ---
 
-### 📬 Get in Touch
+### Get in Touch
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/kushal-mamillapalli)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:km6238@nyu.edu)
