@@ -45,12 +45,6 @@ Production web apps with Next.js 15 and TypeScript, REST/WebSocket backends in F
 
 ---
 
-### Stats
-
-<div align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=Techdude01&show_icons=true&theme=transparent&hide_border=true&title_color=58A6FF&text_color=C9D1D9&icon_color=58A6FF" alt="GitHub Stats" />
----
-
 ### Get in Touch
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/kushal-mamillapalli)
